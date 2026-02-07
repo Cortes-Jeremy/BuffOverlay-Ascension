@@ -1,0 +1,24 @@
+## Interface: 30300
+## Title: BuffOverlay
+## Notes: Overlays chosen auras on top of raid/party frames.
+## Author: clicket, JC
+## Version: v12.7.2
+## X-Website: https://github.com/clicketz/buff-overlay
+## X-Curse-Project-ID: 296067
+## X-WoWI-ID: 24683
+## X-Wago-ID: RBKpvqNE
+## DefaultState: Enabled
+## SavedVariables: BuffOverlayDB
+
+BuffOverlay_Compat.lua
+
+Border.xml
+embeds.xml
+
+Init.lua
+locales.xml
+
+Spells\spellList_Wrath.lua
+AddonCompatibility.lua
+BuffOverlay.lua
+Options.lua
